@@ -1,0 +1,89 @@
+*{
+  box-sizing: 0;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background: #f6f6f6;
+  font-family: 'Arial';
+}
+
+header{
+  background: #111;
+  color: white;
+  font-size: 40px;
+  padding: 1rem;
+  position: sticky;
+  display: flex;
+  justify-content: left;
+  top: 0;
+  box-shadow: 10px 0px 10px #2c2c2c;
+  z-index: 99;
+}
+
+p{
+  color: rgb(94, 172, 250);
+}
+
+main {
+  font-family: Arial, sans-serif;
+  max-width: 70%;
+  margin: 0 auto;
+  padding: 20px;
+  font-size: 18px;
+}
+
+.produto {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.produto .preco{
+  color: rgb(94, 172, 250);
+}
+
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 20px;
+  padding: 10px;
+  font-size: 18px;
+}
+
+#carrinho {
+  margin-top: 30px;
+  border-top: 2px solid #333;
+  padding-top: 20px;
+}
+
+.item-carrinho {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  align-items: center;
+  font-size: 22px;
+}
+
+#total {
+  font-weight: bold;
+  font-size: 1.2em;
+  margin-top: 20px;
+  color: rgb(94, 172, 250);
+}
+
+.produto-image{
+    width: 10%;
+    height: 10%;
+    object-fit: cover;
+    margin-right: 15px;
+    border-radius: 4px;
+}
+
+.produto span{
+  font-size: 25px;
+}
